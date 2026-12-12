@@ -1,0 +1,96 @@
+@import "./design/tokens.css";
+@import "./design/components.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font-family: var(--f-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--c-accent);
+  outline-offset: 6px;
+}
+
+/* ---------- Deck chrome ---------- */
+
+.viewport {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--c-bg);
+}
+
+.stage {
+  position: relative;
+  background: var(--c-bg);
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+}
+
+.deck-footer {
+  position: absolute;
+  right: 48px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  font-family: var(--f-display);
+  font-size: var(--t-caption);
+  color: var(--c-ink-muted);
+  user-select: none;
+  transition: opacity 0.4s;
+}
+
+.deck-fs {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--r-pill);
+  color: var(--c-ink-muted);
+  transition: background-color 0.2s, color 0.2s;
+}
+.deck-fs:hover {
+  background: var(--c-surface);
+  color: var(--c-accent);
+}
+
+/* Fullscreen + mouse idle: clean screen for presenting */
+.viewport[data-hide-chrome] { cursor: none; }
+.viewport[data-hide-chrome] .deck-footer { opacity: 0; }
+
+.deck-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 6px;
+  width: 100%;
+  background: var(--c-accent);
+  transform-origin: left center;
+}

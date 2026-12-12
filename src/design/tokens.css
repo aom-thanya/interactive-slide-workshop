@@ -1,0 +1,80 @@
+/*
+ * Design tokens — the single source of truth for the deck's look.
+ * Derived from slide 1 (BEYOND SLIDES). Every slide uses these; never hard-code
+ * colors, fonts or sizes inside a slide file.
+ * Sizes are in px on the fixed 1920×1080 stage (the Deck scales it to the screen).
+ */
+:root {
+  /* Color — white canvas, charcoal ink, two accents used sparingly */
+  --c-bg: #ffffff;
+  --c-surface: #fafafa;     /* cards, image frames */
+  --c-line: #e6e6e6;        /* borders, dividers */
+  --c-ink: #3f3f3f;         /* headings + body (from slide 1) */
+  --c-ink-soft: #6b6b6b;    /* secondary text */
+  --c-ink-muted: #a8a8a8;   /* captions, counters */
+  --c-accent: #f2994a;      /* orange: hover, progress, "pay attention" */
+  --c-accent-soft: #fdf0e3;
+  --c-teal: #0b7b80;        /* teal: key words, answers, "the good way" */
+  --c-teal-soft: #e3f1ef;
+  --c-teal-mid: #3d9a9e;    /* middle step between teal and teal-soft (pyramid) */
+  --c-bad: #d9534f;         /* only for do / don't comparisons */
+  --c-bad-soft: #fbeaea;
+
+  /* Illustration palette — only for the 2D vector characters in src/design/illustrations */
+  --il-skin: #f9c89b;
+  --il-skin-shade: #eaa877;
+  --il-hair-dark: #5e3d33;
+  --il-hair-warm: #b8693f;
+  --il-blush: #f28b82;
+  --il-accent-shade: #d97b2b; /* darker orange for sweater details */
+  --il-teal-shade: #075a5e;   /* darker teal for sweater details */
+  --il-grey: #a9abb6;         /* elephant, steam */
+  --il-grey-shade: #8d8f9b;
+  --il-grey-light: #c9cbd3;
+  --il-dog: #e3a462;
+  --il-dog-shade: #b97b3f;
+  --il-cream: #f8e6cb;
+  --il-brain: #f5aebf;
+  --il-brain-shade: #e0809a;
+  --il-yellow: #f6c344;       /* lightning, light bulb */
+  --il-paper: #ffffff;
+
+  /* Type — League Spartan for English display, Prompt for Thai + body */
+  --f-display: "League Spartan", "Prompt", system-ui, sans-serif;
+  --f-text: "Prompt", "League Spartan", system-ui, sans-serif;
+
+  --t-display: 176px;  /* section title (uppercase EN) */
+  --t-xl: 128px;       /* big statement next to a picture */
+  --t-h1: 96px;        /* big Thai statement / question slide */
+  --t-h2: 72px;        /* content slide title */
+  --t-h3: 48px;        /* card title */
+  --t-lead: 40px;      /* subtitle under a title */
+  --t-body: 34px;      /* normal text */
+  --t-small: 28px;     /* card description */
+  --t-caption: 22px;   /* source links, counters */
+
+  --w-regular: 400;
+  --w-semibold: 600;
+  --w-bold: 700;
+  --w-black: 800;
+
+  /* Space — 8px scale */
+  --s-1: 8px;
+  --s-2: 16px;
+  --s-3: 24px;
+  --s-4: 32px;
+  --s-5: 48px;
+  --s-6: 64px;
+  --s-7: 96px;
+  --s-8: 128px;
+  --pad-x: 140px;  /* slide side margins */
+  --pad-y: 110px;  /* slide top/bottom margins */
+
+  /* Shape */
+  --r-sm: 12px;
+  --r-md: 24px;
+  --r-pill: 999px;
+  --border: 2px solid var(--c-line);
+  --border-ink: 2px solid var(--c-ink);
+  --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
